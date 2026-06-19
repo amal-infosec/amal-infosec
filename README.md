@@ -1,6 +1,6 @@
 # Hi, I'm Amal 👋
 
-Linux System Administrator and Cybersecurity Enthusiast from Kerala, India.
+Linux System Administrator and Cybersecurity Enthusiast.
 
 I focus on Linux administration, networking, virtualization, automation, and cybersecurity through hands-on home lab environments and practical projects.
 
